@@ -43,7 +43,7 @@ python visualize.py
 ## Project Structure
 
 ```
-drywall/
+drywall-clipseg/
 ├── config.py                # Seeds, hyperparams, paths, prompt mappings
 ├── requirements.txt
 ├── notebook.ipynb           # Colab notebook — runs full pipeline
@@ -77,3 +77,7 @@ drywall/
 - Batch size: 8
 - Learning rate: 1e-4
 - Epochs: 50 (early stopping patience=10)
+
+## Report
+
+[Prompted_Segmentation_for_Drywall_QA.pdf](Prompted_Segmentation_for_Drywall_QA.pdf) covers the approach and results. [SETUP.md](SETUP.md) has step-by-step instructions.
